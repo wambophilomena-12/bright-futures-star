@@ -143,7 +143,6 @@ export const AccountSheet = ({ children }: AccountSheetProps) => {
               {menuItems.map((section, idx) => {
                 const visibleItems = section.items.filter(item => item.show);
                 if (visibleItems.length === 0) return null;
-
                 return (
                   <div key={idx} className="space-y-2">
                     <h3 className="ml-2 text-[9px] font-black text-slate-400 uppercase tracking-[0.2em]">
